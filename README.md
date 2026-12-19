@@ -5,10 +5,6 @@
 
 Desenvolvedora em formação🚀
 
-Olá! Eu sou a Melissa 👋🏻
-
-Sou formada em Logística e atualmente estou em transição de carreira para a área de Tecnologia. Estou cursando Desenvolvimento Back-End e também possuo conhecimentos em Desenvolvimento Front-End.
-
 Utilizo este espaço para compartilhar meus projetos, exercícios, aprendizados e acompanhar minha evolução como Desenvolvedora.
 
 <div  align="center"> 
@@ -28,17 +24,6 @@ Utilizo este espaço para compartilhar meus projetos, exercícios, aprendizados 
    <br>
    <br>
  <div align="center">
-
-🛠️ Ferramentas
-
-<p align="left"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> </p>
-
-📂 Projetos
-🚧 Em construção...
-
-Estou desenvolvendo projetos para colocar em prática meus conhecimentos em JavaScript, Node.js, APIs e desenvolvimento Back-End.
-
-Em breve, novos projetos estarão disponíveis aqui. 🚀
 
 🔗 Conecte-se Comigo
 
