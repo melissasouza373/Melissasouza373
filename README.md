@@ -3,7 +3,7 @@
 
 👩🏻‍💻 Melissa Souza
 
-Desenvolvedora Back-End em formação 🚀
+Desenvolvedora em formação🚀
 
 Olá! Eu sou a Melissa 👋🏻
 
@@ -11,15 +11,23 @@ Sou formada em Logística e atualmente estou em transição de carreira para a �
 
 Utilizo este espaço para compartilhar meus projetos, exercícios, aprendizados e acompanhar minha evolução como Desenvolvedora.
 
-💻 Tech Stack
-
-🎨 Front-End
-
-<p align="left"> <img src="https://img.shields.io/badge/HTML5-E34C26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/> </p>
-
-⚙️ Back-End
-
-<p align="left"> <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/> </p>
+<div  align="center"> 
+  <div style="display: inline_block">
+    <br>
+    <h1 align="center">Tecnologias Que Uso No Dia</h1>
+    <img align="center" height="60" width="70" alt="html-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
+    <img align="center" height="60" width="70" alt="css-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+    <img align="center" height="60" width="70" alt="js-icon"  src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
+    <img align="center" height="60" width="70" alt="react-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
+    <img align="center" height="60" width="70" alt="nodejs-icon" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
+    
+   </div>
+   <br>
+   <br>
+   <br>
+   <br>
+   <br>
+ <div align="center">
 
 🛠️ Ferramentas
 
